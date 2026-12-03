@@ -20,6 +20,6 @@ spec:
     spec:
       containers:
         - name: playground
-          image: nginx:1.16.1
+          image: wil42/playground:v1
           ports:
             - containerPort: 8888
